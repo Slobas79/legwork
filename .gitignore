@@ -1,0 +1,7 @@
+# Python bytecode, made when the tests import legwork.py
+__pycache__/
+# macOS Finder metadata
+.DS_Store
+# ~/.gitignore_global ignores README.md and CLAUDE.md, but this repo needs both
+!README.md
+!CLAUDE.md
